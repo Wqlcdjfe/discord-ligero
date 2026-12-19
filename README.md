@@ -1,21 +1,18 @@
 # Discord Ligero
 
-Cliente de Discord para Windows que gasta menos memoria y procesador.
+Hola gente. Hice este coso porque el Discord normal me comía la RAM y estaba aburrido. Si quieres usarlo, úsalo.
 
-## Qué trae
+Es un Discord para Windows que gasta menos memoria y procesador. Le puse barra de título propia, bandeja del sistema, temas, plugins (vienen apagados) y que arranque con Windows.
 
-- Barra de título propia y bandeja del sistema
-- Temas desde un catálogo, con aviso de cuáles sirven en el Discord actual
-- Plugins opcionales, apagados por defecto
-- Arranque con Windows y aviso de mensajes en el ícono
+Es un proyecto de pruebas, testeado por mí en mi PC. Si algo te falla avísame.
 
-## Descarga
+## Cómo lo bajo
 
-Baja el zip desde [Releases](../../releases/latest), descomprímelo y abre `DiscordLigero.exe`.
+Entra a [Releases](../../releases/latest), baja el zip, descomprímelo y abre `DiscordLigero.exe`.
 
-Necesita Windows 10 u 11 y [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0).
+Necesitas Windows 10 u 11 y el [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0).
 
-## Compilar
+## Si lo quieres compilar tú
 
 ```
 dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o salida
@@ -23,4 +20,4 @@ dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile
 
 ## Aviso
 
-Proyecto no oficial. No está afiliado con Discord Inc.
+No es oficial y no estoy afiliado con Discord Inc.
